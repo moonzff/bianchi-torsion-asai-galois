@@ -1,6 +1,9 @@
 # Archimedean Spin Locks, Double-Even Clifford Windows, and $\mathbb{Q}(\sqrt{-7})$ Bianchi Torsion Realizations of $\mathrm{O}_4^+(\mathbb{F}_\ell)$ Groups over $\mathbb{Q}$
 
-**Author:** Moonz Li ([ORCID: 0009-0000-6174-6349](https://orcid.org/0009-0000-6174-6349))
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25321694.svg)](https://doi.org/10.5281/zenodo.25321694)
+
+**Author:** Moonz Li ([ORCID: 0009-0000-6174-6349](https://orcid.org/0009-0000-6174-6349))  
+**Permanent Zenodo Archive:** [https://doi.org/10.5281/zenodo.25321694](https://doi.org/10.5281/zenodo.25321694)
 
 This repository contains the AMS-LaTeX manuscript, the standalone zero-dependency Python 3.9+ deterministic verification suite (`verify_all.py`), the zero-`sorry` Lean 4 kernel micro-formalization (`lean4/BianchiAsaiCore.lean`), and the precomputed JSON verification certificates (`results/verification_certificates.json`).
 

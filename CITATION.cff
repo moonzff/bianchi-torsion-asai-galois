@@ -6,6 +6,7 @@ authors:
     orcid: "https://orcid.org/0009-0000-6174-6349"
 title: "Archimedean Spin Locks, Double-Even Clifford Windows, and Q(sqrt(-7)) Bianchi Torsion Realizations of O_4^+(F_l) Groups over Q"
 version: 1.0.0
+doi: 10.5281/zenodo.25321694
 date-released: 2026-12-17
 url: "https://github.com/moonzff/bianchi-torsion-asai-galois"
 license: MIT
