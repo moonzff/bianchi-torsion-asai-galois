@@ -1,0 +1,207 @@
+{
+  "elapsed_seconds": 23.235,
+  "theorem_1_spin_locks_and_bott_window": {
+    "p1_permutation_2An_spin_blindness": [
+      {
+        "l": 5,
+        "l_mod_8": 5,
+        "disjoint_2_cycles_on_P1": 2,
+        "double_cover_2An_involution_lift_order": 4,
+        "p1_permutation_spin_blind": false
+      },
+      {
+        "l": 7,
+        "l_mod_8": 7,
+        "disjoint_2_cycles_on_P1": 4,
+        "double_cover_2An_involution_lift_order": 2,
+        "p1_permutation_spin_blind": true
+      },
+      {
+        "l": 11,
+        "l_mod_8": 3,
+        "disjoint_2_cycles_on_P1": 6,
+        "double_cover_2An_involution_lift_order": 4,
+        "p1_permutation_spin_blind": false
+      },
+      {
+        "l": 13,
+        "l_mod_8": 5,
+        "disjoint_2_cycles_on_P1": 6,
+        "double_cover_2An_involution_lift_order": 4,
+        "p1_permutation_spin_blind": false
+      },
+      {
+        "l": 17,
+        "l_mod_8": 1,
+        "disjoint_2_cycles_on_P1": 8,
+        "double_cover_2An_involution_lift_order": 2,
+        "p1_permutation_spin_blind": true
+      },
+      {
+        "l": 19,
+        "l_mod_8": 3,
+        "disjoint_2_cycles_on_P1": 10,
+        "double_cover_2An_involution_lift_order": 4,
+        "p1_permutation_spin_blind": false
+      },
+      {
+        "l": 23,
+        "l_mod_8": 7,
+        "disjoint_2_cycles_on_P1": 12,
+        "double_cover_2An_involution_lift_order": 2,
+        "p1_permutation_spin_blind": true
+      },
+      {
+        "l": 29,
+        "l_mod_8": 5,
+        "disjoint_2_cycles_on_P1": 14,
+        "double_cover_2An_involution_lift_order": 4,
+        "p1_permutation_spin_blind": false
+      },
+      {
+        "l": 31,
+        "l_mod_8": 7,
+        "disjoint_2_cycles_on_P1": 16,
+        "double_cover_2An_involution_lift_order": 2,
+        "p1_permutation_spin_blind": true
+      },
+      {
+        "l": 41,
+        "l_mod_8": 1,
+        "disjoint_2_cycles_on_P1": 20,
+        "double_cover_2An_involution_lift_order": 2,
+        "p1_permutation_spin_blind": true
+      },
+      {
+        "l": 43,
+        "l_mod_8": 3,
+        "disjoint_2_cycles_on_P1": 22,
+        "double_cover_2An_involution_lift_order": 4,
+        "p1_permutation_spin_blind": false
+      },
+      {
+        "l": 47,
+        "l_mod_8": 7,
+        "disjoint_2_cycles_on_P1": 24,
+        "double_cover_2An_involution_lift_order": 2,
+        "p1_permutation_spin_blind": true
+      }
+    ],
+    "so8_spinor_norm_spectroscopy": [
+      {
+        "motive": "DoubleEven_8Fold_Weight8_(q_minus=2_even)",
+        "primes_tested": 12,
+        "spin_lift_passes": 12
+      },
+      {
+        "motive": "K3_Weight2_Untwisted_(q_minus=3_odd)",
+        "primes_tested": 12,
+        "spin_lift_passes": 6
+      }
+    ]
+  },
+  "theorem_2_live_bianchi_torsion_and_asai_wreath": {
+    "verified_live_torsion_packets": [
+      {
+        "id": "Pkt1_p463_mod23",
+        "level": "Gamma_0(p_463) [mu=464, dim_Q=2->dim_F23=3]",
+        "l": 23,
+        "traces": {
+          "p2": 7,
+          "p2b": 4,
+          "p7": 5,
+          "p11": 5,
+          "p11b": 1
+        },
+        "I_PCSD_p2_mod_l": 20,
+        "GL2_Fl_surjective_over_K": true,
+        "K_galois_image_SO4_plus_order": 147476736,
+        "Q_galois_image_full_O4_plus_order": 294953472
+      },
+      {
+        "id": "Pkt2_p571_mod23",
+        "level": "Gamma_0(p_571) [mu=572, dim_Q=2->dim_F23=3]",
+        "l": 23,
+        "traces": {
+          "p2": 6,
+          "p2b": 4,
+          "p7": 13,
+          "p11": 16,
+          "p11b": 18
+        },
+        "I_PCSD_p2_mod_l": 17,
+        "GL2_Fl_surjective_over_K": true,
+        "K_galois_image_SO4_plus_order": 147476736,
+        "Q_galois_image_full_O4_plus_order": 294953472
+      },
+      {
+        "id": "Pkt3_inert31_mod23",
+        "level": "Gamma_0((31)) [mu=962, dim_Q=11->dim_F23=13]",
+        "l": 23,
+        "traces": {
+          "p2": 2,
+          "p2b": 20,
+          "p7": 18,
+          "p11": 14,
+          "p11b": 12
+        },
+        "I_PCSD_p2_mod_l": 13,
+        "GL2_Fl_surjective_over_K": true,
+        "K_galois_image_SO4_plus_order": 147476736,
+        "Q_galois_image_full_O4_plus_order": 294953472
+      },
+      {
+        "id": "Pkt4_p571_mod29",
+        "level": "Gamma_0(p_571) [mu=572, dim_Q=2->dim_F29=3]",
+        "l": 29,
+        "traces": {
+          "p2": 20,
+          "p2b": 13,
+          "p7": 5,
+          "p11": 7,
+          "p11b": 2
+        },
+        "I_PCSD_p2_mod_l": 27,
+        "GL2_Fl_surjective_over_K": true,
+        "K_galois_image_SO4_plus_order": 593409600,
+        "Q_galois_image_full_O4_plus_order": 1186819200
+      },
+      {
+        "id": "Pkt5_p827_mod29",
+        "level": "Gamma_0(p_827) [mu=828, dim_Q=2->dim_F29=3]",
+        "l": 29,
+        "traces": {
+          "p2": 26,
+          "p2b": 24,
+          "p7": 9,
+          "p11": 2,
+          "p11b": 16
+        },
+        "I_PCSD_p2_mod_l": 26,
+        "GL2_Fl_surjective_over_K": true,
+        "K_galois_image_SO4_plus_order": 593409600,
+        "Q_galois_image_full_O4_plus_order": 1186819200
+      }
+    ]
+  },
+  "theorems_3_and_4_norm_nebentypus_and_go4": {
+    "bare_level_23_norm_nebentypus": {
+      "fine_4_relators_holonomy_trivial": true,
+      "dim_H1_char0_P100057": 10,
+      "dim_H1_mod23": 10,
+      "pure_torsion_excess": 0,
+      "packet_9_9_18_cartan_types": [
+        [
+          "SPLIT_CARTAN",
+          11
+        ],
+        [
+          "NONSPLIT_CARTAN",
+          4
+        ]
+      ],
+      "realizes_surjective_SL2_F23_over_Q_sqrt_minus7": true
+    },
+    "go4_kronecker_sign_stripping_passed": "1000 / 1000"
+  }
+}

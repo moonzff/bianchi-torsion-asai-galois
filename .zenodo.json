@@ -1,0 +1,22 @@
+{
+  "title": "Archimedean Spin Locks, Double-Even Clifford Windows, and Q(sqrt(-7)) Bianchi Torsion Realizations of O_4^+(F_l) Groups over Q",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Li, Moonz",
+      "orcid": "0009-0000-6174-6349"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "inverse Galois problem",
+    "Bianchi groups",
+    "cohomology torsion",
+    "Asai tensor induction",
+    "spinor norm",
+    "Witt invariant",
+    "orthogonal groups over finite fields"
+  ],
+  "description": "<p>Manuscript, zero-dependency Python 3.9+ deterministic verification suite, and zero-sorry Lean 4 kernel micro-formalization establishing P^1(F_l) permutation double-cover parity obstructions at l = +-1 (mod 8), SO_8^+(F_l) Cartan-Dieudonne spinor-norm windows for double-even motives, explicit norm-Euclidean tree-gauged extraction of five pure mod-23 and mod-29 Bianchi torsion Hecke eigenpackets over Q(sqrt(-7)), and unconditional realizations of the full split orthogonal groups O_4^+(F_23) and O_4^+(F_29) over Q via twisted Asai tensor induction.</p><p><strong>Generative AI and Computational Verification Disclosure:</strong> Large language model agents (Google DeepMind Antigravity / Gemini, 2026) were utilized during exploratory research for literature cross-referencing, counterexample testing, and drafting Python 3.9 and Lean 4 verification code. All mathematical definitions, theorem statements, proofs, and bibliographic citations were independently verified for accuracy, and every computational claim is backed by the deterministic standalone Python suite in this repository. No generative AI tool is listed as an author, and the human author assumes full responsibility for the integrity and correctness of the work.</p>"
+}

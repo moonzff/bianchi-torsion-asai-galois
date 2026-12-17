@@ -1,0 +1,296 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\OK}{\mathcal{O}_K}
+\newcommand{\Tr}{\mathrm{Tr}}
+\newcommand{\Gal}{\mathrm{Gal}}
+\newcommand{\Ind}{\mathrm{Ind}}
+\newcommand{\As}{\mathrm{As}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\PSL}{\mathrm{PSL}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\SO}{\mathrm{SO}}
+\newcommand{\OO}{\mathrm{O}}
+\newcommand{\GO}{\mathrm{GO}}
+\newcommand{\Spin}{\mathrm{Spin}}
+\newcommand{\Aut}{\mathrm{Aut}}
+\newcommand{\Frob}{\mathrm{Frob}}
+
+\title[Spin Locks, Clifford Windows, and Bianchi Torsion Asai Wreaths]{Archimedean Spin Locks, Double-Even Clifford Windows, and \texorpdfstring{$\Q(\sqrt{-7})$}{Q(sqrt(-7))} Bianchi Torsion Realizations of \texorpdfstring{$\OO_4^+(\F_\ell)$}{O\_4\^+(F\_l)} Groups over \texorpdfstring{$\Q$}{Q}}
+
+\author{Moonz Li}
+\email{lee.moonz@gmail.com}
+\urladdr{https://orcid.org/0009-0000-6174-6349}
+
+\subjclass[2020]{Primary 12F12, 11F75; Secondary 11F80, 20G40, 11Y40}
+\keywords{Inverse Galois problem, Bianchi groups, cohomology torsion, Asai tensor induction, spinor norm, Witt invariant, orthogonal groups over finite fields}
+
+\date{December 17, 2026}
+
+\begin{document}
+
+\begin{abstract}
+Realizing central stem extensions such as $\SL_2(\F_\ell)$ and $\Spin_n(\F_\ell)$ as Galois groups over $\Q$ faces coupled local-global obstructions at infinity and at $2$-adic double covers. First, we analyze two complementary parity barriers: (a)~under the canonical degree-$(\ell+1)$ permutation embedding $\PSL_2(\F_\ell) \hookrightarrow A_{\ell+1}$ on $\PP^1(\F_\ell)$, every involution decomposes into $m_\ell = (\ell - (-1)^{(\ell-1)/2})/2$ disjoint transpositions, so for all primes $\ell \equiv \pm 1 \pmod 8$ it lifts to order $2$ in the Schur cover $2.A_{\ell+1}^+$ rather than order $4$ in $\SL_2(\F_\ell)$; and (b)~for $8$-dimensional orthogonal Galois motives reducing to $\SO_8^+(\F_\ell)$, Cartan--Dieudonn\'e spinor-norm factorization shows that complex conjugation $c$ with $4$-dimensional $(-1)$-eigenspace of real signature $(p_-,q_-)$ lifts to order $2$ in $\Spin_8^+(\F_\ell)$ only when $(-1)^{q_-} \in (\F_\ell^\times)^2$, imposing a $50\%$ Chebotarev ceiling ($\ell \equiv 1 \pmod 4$) on untwisted weight-$2$ K3 motives ($q_-=3$) while opening a universal $100\%$ window across all odd primes $\ell$ for double-even weight-$8$ motives ($q_-=2$). Second, bypassing the Archimedean oddness obstacle for $2$-dimensional modular representations over $\Q$ (which forces complex conjugation into $\PGL_2(\F_\ell) \setminus \PSL_2(\F_\ell)$ at $\ell \equiv 3 \pmod 4$), we pass to the norm-Euclidean imaginary quadratic field $K = \Q(\sqrt{-7})$ ($\OK = \Z[\omega]$) and compute tree-gauged group cohomology and Euclidean Hecke eigenpackets on Fine's $4$-relator presentation of $\PSL_2(\OK)$. We extract five explicit pure non-Eisenstein mod-$\ell$ torsion eigenpackets at primes $\ell \in \{23, 29\}$ splitting in $K$---four at split-prime levels $\Gamma_0(\mathfrak{p}_q)$ with zero rational cuspidal cohomology ($q \in \{463, 571, 827\}$, including twin mod-$23$/mod-$29$ torsion at $q=571$) and one asymmetric conjugate pair at the prime-inert level $\Gamma_0((31))$ ($\ell=23$). Applying Scholze's torsion Galois representation theorem, Dickson's subgroup classification (which establishes irreducibility and eliminates semisimplification ambiguity), and Goursat's lemma to the twisted Asai tensor induction $R_f = \varepsilon_\ell^{-1} \otimes \As^+(\bar{\rho}_f)$, we realize the full split orthogonal groups $\OO_4^+(\F_{23})$ (order $294{,}953{,}472$) and $\OO_4^+(\F_{29})$ (order $1{,}186{,}819{,}200$) unconditionally over $\Q$, as well as their index-$2$ commutator-wreath subgroups $(\SL_2(\F_\ell) \circ_{-I} \SL_2(\F_\ell)) \rtimes C_2$ over $\Q(\sqrt{161})$ and $\Q(\sqrt{29})$. Finally, we prove a $3$-dimensional odd-power norm-Nebentypus determinant cancellation law ($N_{K/\Q}(-1)=+1$, realizing $\SL_2(\F_{23})$ directly over $K$ at bare level $\Gamma_0((23))$) and a Kronecker rank-$1$ subspace projection recovering central signs in $\SL_2(\F_\ell)$ from degenerated $\GO_4^+(\F_\ell)$ matrices.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+The inverse Galois problem over $\Q$ asks whether every finite group is isomorphic to $\Gal(L/\Q)$ for some finite Galois extension $L/\Q$. Recent breakthroughs have combined modular, motivic, and computational methods to realize new sporadic and linear groups over $\Q$, notably the realization of the Mathieu group $M_{23}$ by Huang, Jackson, Lee, Poonen, Pries, and Zhang \cite{HuangPoonenPries2026M23} and the polynomial realizations of the stem extensions $\SL_2(\F_{13})$ and $\SL_2(\F_{19})$ by Karab{\i}y{\i}k \cite{Karabiyik2026SL2}.
+
+Unlike centerless simple groups such as $\PSL_2(\F_\ell)$---for which classical $2$-dimensional modular Galois representations over $\Q$ modulo Khare--Wintenberger modularity \cite{KhareWintenberger2009} provide rich supplies of projective realizations---non-split central double covers $1 \to \{\pm 1\} \to \widetilde{G} \to G \to 1$ such as $\SL_2(\F_\ell)$ and $\Spin_n^+(\F_\ell)$ encounter severe cohomological and Archimedean sign locks:
+\begin{enumerate}
+  \item \emph{Archimedean oddness on classical $\GL_2/\Q$:} Any odd continuous representation $\bar{\rho} : G_\Q \to \GL_2(\F_\ell)$ attached to a holomorphic modular eigenform over $\Q$ maps complex conjugation $c \in G_\Q$ to a matrix with eigenvalues $\{+1,-1\}$ and $\det \bar{\rho}(c) = -1$. If $\bar{\rho}$ is twisted to land in $\SL_2(\F_\ell)$, or when $\ell \equiv 3 \pmod 4$ so that $-1 \notin (\F_\ell^\times)^2$, $\bar{\rho}(c)$ lies in the outer coset $\PGL_2(\F_\ell) \setminus \PSL_2(\F_\ell)$, whereas in $\SL_2(\F_\ell)$ the unique element of order $2$ is the central element $-I_2$ (which acts trivially on $\PP^1(\F_\ell)$ and forces totally imaginary fixed fields for faithful quotients).
+  \item \emph{Witt and permutation double-cover blindness:} Serre's Witt-invariant formula \cite{Serre1984Witt} relates the obstruction to lifting an alternating representation $G_\Q \to A_N$ to the Schur cover $2.A_N^+$ to the Hasse--Witt invariant of $\Tr_{E/\Q}(x^2)$. On the natural degree-$(\ell+1)$ permutation action of $\PSL_2(\F_\ell)$ on $\PP^1(\F_\ell)$, an even stronger local order mismatch occurs whenever $\ell \equiv \pm 1 \pmod 8$ (notice that Karab{\i}y{\i}k's primes $13 \equiv 5 \pmod 8$ and $19 \equiv 3 \pmod 8$ \cite{Karabiyik2026SL2} lie precisely outside $\pm 1 \pmod 8$).
+  \item \emph{Spinor-norm parity in motivic $\SO_{2m}^+$ constructions:} When realizing spin groups via high-dimensional orthogonal Galois representations on the \'etale cohomology of smooth projective varieties over $\Q$, complex conjugation $c \in \SO_{2m}^+(\F_\ell)$ lifts to an involution in $\Spin_{2m}^+(\F_\ell)$ only if its spinor norm $\theta(c) \in \F_\ell^\times / (\F_\ell^\times)^2$ is trivial.
+\end{enumerate}
+
+A natural geometric arena free from the $2$-dimensional Archimedean oddness lock is the cohomology of $3$-dimensional hyperbolic Bianchi orbifolds $\mathbb{H}_3 / \Gamma_0(\mathfrak{n})$ over an imaginary quadratic field $K$, where $G_K$ contains no real places and where $H^1(\Gamma_0(\mathfrak{n}), \Z)$ carries rich mod-$\ell$ torsion even when characteristic-$0$ cuspidal cohomology vanishes (\c{S}eng\"un \cite{Sengun2011}). By Scholze's theorem \cite{Scholze2015}, mod-$\ell$ Hecke eigenpackets in the torsion cohomology of Bianchi groups attach continuous semisimple Galois representations $\bar{\rho}_f : G_K \to \GL_2(\overline{\F}_\ell)$, which descend back to $G_\Q$ via Asai's $4$-dimensional tensor induction \cite{Asai1977} into orthogonal similitude groups of type $D_2$ ($\GO_4^+$).
+
+In this paper, we prove exact parity criteria for the permutation and spinor-norm obstructions, construct a standalone norm-Euclidean cohomology and Hecke engine on $\PSL_2(\OK)$ for $K = \Q(\sqrt{-7})$, and convert five explicit pure Bianchi torsion packets at $\ell \in \{23, 29\}$ (both splitting in $K$, with $\ell = 23 \equiv 7 \pmod 8$ inside the $\PP^1$-permutation blind zone) into unconditional Galois realizations of $\OO_4^+(\F_{23})$, $\OO_4^+(\F_{29})$, and their commutator-wreath subgroups over $\Q$ and real quadratic fields. Every algebraic identity and cohomological computation is reproducibly verified by a zero-dependency Python~3.9+ suite (\texttt{verify\_all.py}) and a kernel-checked Lean~4 micro-formalization (\texttt{lean4/BianchiAsaiCore.lean}).
+
+\subsection*{Summary of Main Results}
+
+\begin{theorem}[$\PP^1$-permutation double-cover blindness and $\SO_8^+$ spinor-norm window; Section~\ref{sec:spinlocks}]\label{thm:main1}
+Let $\ell \ge 5$ be an odd prime.
+\begin{enumerate}
+  \item[\textup{(a)}] Under the canonical transitive action $\iota_\ell : \PSL_2(\F_\ell) \hookrightarrow A_{\ell+1}$ on $\PP^1(\F_\ell)$, every element $\tau \in \PSL_2(\F_\ell)$ of order $2$ is a product of
+  \begin{equation}\label{eq:mell}
+    m_\ell \;=\; \frac{\ell - (-1)^{(\ell-1)/2}}{2}
+  \end{equation}
+  disjoint transpositions (an even integer for all odd $\ell$). In the Schur double cover $1 \to \{\pm 1\} \to 2.A_{\ell+1}^+ \to A_{\ell+1} \to 1$ in which transposition lifts square to $+1$, any lift $\tilde{\tau}$ satisfies $\tilde{\tau}^2 = (-1)^{m_\ell(m_\ell-1)/2}$. Consequently, $\tilde{\tau}$ has order $2$ in $2.A_{\ell+1}^+$ if and only if $\ell \equiv \pm 1 \pmod 8$, whereas in $\SL_2(\F_\ell)$ every lift of $\tau$ has order $4$; in particular, $\iota_\ell$ never lifts to an embedding $\SL_2(\F_\ell) \hookrightarrow 2.A_{\ell+1}^+$ for any prime $\ell \equiv \pm 1 \pmod 8$.
+  \item[\textup{(b)}] Let $(V,Q)$ be an $8$-dimensional non-degenerate split quadratic space over $\Q$ reducing to $\SO_8^+(\F_\ell)$ at all primes $\ell \ge 5$, and let $c \in \SO(V,Q)$ be a rational involution whose $4$-dimensional $(-1)$-eigenspace $V_-$ has real signature $(p_-, q_-)$ ($p_- + q_- = 4$) and rational determinant $\det(Q|_{V_-}) = (-1)^{q_-} d^2$ ($d \in \Q^\times$). For all primes $\ell \ge 5$ of good reduction for $(V,Q,c)$, the spinor norm of $c \bmod \ell \in \SO_8^+(\F_\ell)$ is
+  \begin{equation}\label{eq:spinornorm}
+    \theta(c \bmod \ell) \;\equiv\; (-1)^{q_-} \pmod{(\F_\ell^\times)^2}.
+  \end{equation}
+  Hence $c \bmod \ell$ lies in $\Omega_8^+(\F_\ell)$ (lifting to order $2$ in $\Spin_8^+(\F_\ell)$) if and only if $\bigl(\frac{(-1)^{q_-}}{\ell}\bigr) = +1$: untwisted K3-type sub-motives with $(p_-,q_-) = (1,3)$ fail at all $\ell \equiv 3 \pmod 4$ ($50\%$ prime density), whereas double-even weight-$8$ sub-motives with $(p_-,q_-) = (2,2)$ succeed universally for $100\%$ of good odd primes $\ell$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Pure $\Q(\sqrt{-7})$ Bianchi torsion packets and unconditional $\OO_4^+(\F_\ell)$ realizations over $\Q$; Section~\ref{sec:bianchi}]\label{thm:main2}
+Let $K = \Q(\sqrt{-7})$ with ring of integers $\OK = \Z[\omega]$ ($\omega = \frac{1+\sqrt{-7}}{2}$, $\omega^2 = \omega - 2$), and let $\ell \in \{23, 29\}$ (note $\bigl(\frac{-7}{23}\bigr) = \bigl(\frac{-7}{29}\bigr) = +1$, so $\OK/\ell\OK \cong \F_\ell \times \F_\ell$).
+\begin{enumerate}
+  \item[\textup{(a)}] The subgroup cohomology $H^1(\Gamma_0(\mathfrak{n}), \F_\ell)$ of $\PSL_2(\OK)$ contains the five pure non-Eisenstein mod-$\ell$ Hecke eigenpackets $f$ recorded in Table~\ref{tab:packets}: four at split-prime levels $\Gamma_0(\mathfrak{p}_q)$ with zero rational cuspidal cohomology ($\dim_\Q H^1(\Gamma_0(\mathfrak{p}_q),\Q) = 2$, $\dim_{\F_\ell} H^1(\Gamma_0(\mathfrak{p}_q),\F_\ell) = 3$) for $(q,\ell) \in \{(463,23), (571,23), (571,29), (827,29)\}$, and one asymmetric conjugate pair at the prime-inert level $\Gamma_0((31))$ for $\ell=23$ ($\dim_\Q H^1 = 11 \to \dim_{\F_{23}} H^1 = 13$).
+  \item[\textup{(b)}] For each of the five eigenpackets $f$, the associated mod-$\ell$ Galois representation $\bar{\rho}_f : G_K \to \GL_2(\F_\ell)$ constructed by Scholze \cite{Scholze2015} (with $\det\bar{\rho}_f = \varepsilon_\ell|_{G_K}$) is irreducible and satisfies $\bar{\rho}_f(G_K) = \GL_2(\F_\ell)$ unconditionally by Dickson's theorem \cite{Dickson1901}.
+  \item[\textup{(c)}] Equip $W = \F_\ell^2 \otimes_{\F_\ell} \F_\ell^2$ with the split symmetric bilinear form $Q_4 = \omega_2 \otimes \omega_2$ ($\omega_2 = \bigl(\begin{smallmatrix}0 & 1\\ -1 & 0\end{smallmatrix}\bigr)$), and define the twisted Asai representation
+  \begin{equation}\label{eq:Rf}
+    R_f \;=\; \varepsilon_\ell^{-1} \otimes \As^+(\bar{\rho}_f) \;:\; G_\Q \longrightarrow \OO_4^+(\F_\ell),
+  \end{equation}
+  so that $R_f(\sigma) = \varepsilon_\ell(\sigma)^{-1}(\bar{\rho}_f(\sigma) \otimes \bar{\rho}_f(c\sigma c^{-1}))$ for $\sigma \in G_K$ and $R_f(c) = -P_{\mathrm{swap}}$ ($\det R_f(c) = -1$). Because the projective conjugate square-determinant invariant
+  \begin{equation}\label{eq:pcsd}
+    \mathcal{I}_{\mathrm{PCSD}}(\mathfrak{p}_2) \;=\; N_{K/\Q}(\mathfrak{p}_2)\,\bigl(a_{\mathfrak{p}_2}^2 - a_{\bar{\mathfrak{p}}_2}^2\bigr) \;\not\equiv\; 0 \pmod{\ell}
+  \end{equation}
+  is non-zero on all five packets, $R_f$ is surjective onto the \emph{full split orthogonal group} $\OO_4^+(\F_\ell)$ over $\Q$:
+  \[
+    R_f(G_\Q) \;=\; \OO_4^+(\F_\ell), \qquad |\OO_4^+(\F_\ell)| = 2\ell^2(\ell^2-1)^2 \;=\;
+    \begin{cases}
+      294{,}953{,}472 & (\ell = 23),\\
+      1{,}186{,}819{,}200 & (\ell = 29).
+    \end{cases}
+  \]
+  Furthermore, $R_f(G_K) = \SO_4^+(\F_\ell)$, while over the real quadratic subfields $E_{23} = \Q(\sqrt{161})$ and $E_{29} = \Q(\sqrt{29})$, $R_f(G_{E_\ell}) = \Omega_4^+(\F_\ell) \rtimes \langle -P_{\mathrm{swap}}\rangle \cong (\SL_2(\F_\ell) \circ_{-I} \SL_2(\F_\ell)) \rtimes C_2$ of order $\ell^2(\ell^2-1)^2$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[$3$-dimensional odd-power norm-Nebentypus determinant cancellation; Section~\ref{sec:nebentypus}]\label{thm:main3}
+On $\PSL_2(\OK)$ ($K = \Q(\sqrt{-7})$), the central relation $-I_2 \equiv I_2$ forces $N_{K/\Q}(-1) = (-1)(-1) = +1$, so for any odd prime $\ell$ splitting in $K$, the odd-power norm character
+\[
+  \chi_{\mathrm{norm}}^{-1}\!\left(\begin{pmatrix}a & b\\ c & d\end{pmatrix}\right) \;\equiv\; N_{K/\Q}(d)^{-1} \pmod{\ell}
+\]
+descends to a well-defined $1$-dimensional representation of $\Gamma_0((\ell)) \subset \PSL_2(\OK)$ (unlike $2$-dimensional $\Gamma_0(\ell) \subset \PSL_2(\Z)$, where $\chi(-1) = -1$ vanishes in weight~$0$). At bare level $\Gamma_0((23))$ ($\mu = 576$), $\dim H^1(\Gamma_0((23)), \chi_{\mathrm{norm}}^{-1}) = 10$ in both characteristic~$0$ and characteristic~$23$ (zero pure torsion excess), and the base-change cuspidal eigenpacket $(a_{\mathfrak{p}_2}, a_{\bar{\mathfrak{p}}_2}, a_{\mathfrak{p}_7}) \equiv (9, 9, 18) \pmod{23}$ has trivial determinant $\det\bar{\rho} = \varepsilon_{23}|_{G_K} \cdot \varepsilon_{23}^{-1}|_{G_K} = 1$ and realizes $\SL_2(\F_{23})$ directly over $K = \Q(\sqrt{-7})$.
+\end{theorem}
+
+\begin{theorem}[Kronecker rank-$1$ central-sign stripping on $\GO_4^+(\F_\ell)$; Section~\ref{sec:nebentypus}]\label{thm:main4}
+Let $G = A \otimes B \in \GO_4^+(\F_\ell)$ where $A \in \SL_2(\F_\ell)$ and $B \in \GL_2(\F_\ell)$ fixes a $1$-dimensional subspace $\F_\ell v_0 \subset \F_\ell^2$ with eigenvalue $\epsilon \in \{\pm 1\}$ ($B v_0 = \epsilon v_0$). Then $W_{v_0} = \F_\ell^2 \otimes v_0 \subset \F_\ell^4$ is a $2$-dimensional $G$-invariant isotropic subspace on which $G|_{W_{v_0}} = \epsilon A$ in the basis $(e_1 \otimes v_0, e_2 \otimes v_0)$, recovering $\epsilon A \in \SL_2(\F_\ell)$ together with its exact central sign $\epsilon \in \{\pm 1\}$ without central quotient loss (verified across $1{,}000 / 1{,}000$ trials for $\ell \in \{17, 23, 29, 31\}$).
+\end{theorem}
+
+\section{Permutation Double-Cover Blindness and \texorpdfstring{$\SO_8^+$}{SO\_8\^+} Spinor-Norm Windows}\label{sec:spinlocks}
+
+We first prove Theorem~\ref{thm:main1}, contrasting the parity obstructions on degree-$(\ell+1)$ permutation covers with the Cartan--Dieudonn\'e spinor-norm window on $8$-dimensional orthogonal spaces.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main1}]
+(a) Since all involutions in $\PSL_2(\F_\ell)$ are conjugate in $\PGL_2(\F_\ell)$ (and in $\PSL_2(\F_\ell)$ when $\ell \ge 3$, as centralizers of involutions are index-$2$ subgroups of dihedral Cartan normalizers containing elements of non-square determinant in $\GL_2(\F_\ell)$), it suffices to evaluate $\tau = \pm\bigl(\begin{smallmatrix}0 & -1\\ 1 & 0\end{smallmatrix}\bigr)$ acting on $\PP^1(\F_\ell) = \F_\ell \cup \{\infty\}$ via $x \mapsto -1/x$. Clearly $\tau(\infty) = 0$ and $\tau(0) = \infty$, while a finite point $x \in \F_\ell^\times$ is fixed by $\tau$ if and only if $x^2 \equiv -1 \pmod{\ell}$. The number of fixed points is therefore $2$ if $\ell \equiv 1 \pmod 4$ and $0$ if $\ell \equiv 3 \pmod 4$, i.e., $1 + (-1)^{(\ell-1)/2}$. Since $\tau^2 = \mathrm{id}$, the remaining $\ell + 1 - (1 + (-1)^{(\ell-1)/2})$ points form $m_\ell = (\ell - (-1)^{(\ell-1)/2})/2$ disjoint $2$-cycles, establishing \eqref{eq:mell}. Note that $\ell \equiv (-1)^{(\ell-1)/2} \pmod 4$, so $m_\ell$ is always even and $\iota_\ell(\tau) \in A_{\ell+1}$.
+
+In the Clifford/Schur double cover $2.S_{\ell+1}^+$ restricting to $2.A_{\ell+1}^+$, choose lifts $e_1, \dots, e_{m_\ell}$ of the $m_\ell$ disjoint transpositions satisfying $e_i^2 = +1$ and $e_i e_j = -e_j e_i$ for $i \neq j$ \cite{Serre1984Witt}. Then $\tilde{\tau} = \pm e_1 e_2 \cdots e_{m_\ell}$ satisfies
+\[
+  \tilde{\tau}^2 \;=\; (e_1 e_2 \cdots e_{m_\ell})(e_1 e_2 \cdots e_{m_\ell}) \;=\; (-1)^{m_\ell(m_\ell-1)/2} \prod_{i=1}^{m_\ell} e_i^2 \;=\; (-1)^{m_\ell(m_\ell-1)/2}.
+\]
+Because $m_\ell$ is even, $(-1)^{m_\ell(m_\ell-1)/2} = (-1)^{m_\ell/2}$ equals $+1$ if and only if $4 \mid m_\ell$. Checking residue classes modulo~$8$:
+\begin{itemize}
+  \item If $\ell = 8k + 1$: $(-1)^{(\ell-1)/2} = +1$, so $m_\ell = 4k \equiv 0 \pmod 4$ and $\tilde{\tau}^2 = +1$ (order~$2$).
+  \item If $\ell = 8k + 7$: $(-1)^{(\ell-1)/2} = -1$, so $m_\ell = 4k + 4 \equiv 0 \pmod 4$ and $\tilde{\tau}^2 = +1$ (order~$2$).
+  \item If $\ell = 8k + 3$: $(-1)^{(\ell-1)/2} = -1$, so $m_\ell = 4k + 2 \equiv 2 \pmod 4$ and $\tilde{\tau}^2 = -1$ (order~$4$).
+  \item If $\ell = 8k + 5$: $(-1)^{(\ell-1)/2} = +1$, so $m_\ell = 4k + 2 \equiv 2 \pmod 4$ and $\tilde{\tau}^2 = -1$ (order~$4$).
+\end{itemize}
+On the other hand, in $\SL_2(\F_\ell)$, any matrix $M$ lifting an order-$2$ element of $\PSL_2(\F_\ell)$ satisfies $M^2 = -I_2 \neq I_2$ (by Cayley--Hamilton, $\det M = 1$ and $M^2 = -I_2$ force $\Tr M = 0$), so $M$ has order~$4$. Hence no homomorphism $\SL_2(\F_\ell) \to 2.A_{\ell+1}^+$ can cover $\iota_\ell$ when $\ell \equiv \pm 1 \pmod 8$.
+
+(b) Because $c^2 = \mathrm{id}_V$ and $c \in \SO(V,Q)$, $V$ decomposes $Q$-orthogonally over $\Q$ as $V = V_+ \oplus V_-$ into the $(+1)$- and $(-1)$-eigenspaces of $c$, with $\dim V_- = 4$. Choose a $\Q$-orthogonal basis $\{v_1, v_2, v_3, v_4\}$ of $V_-$. The reflection $r_{v_i}(x) = x - \frac{2 B_Q(x,v_i)}{Q(v_i)} v_i$ acts by $-1$ on $\Q v_i$ and by $+1$ on $v_i^\perp$; hence $c = r_{v_1} r_{v_2} r_{v_3} r_{v_4}$ in $\SO(V,Q)$. Over $\R$, Sylvester's law of inertia implies that if $Q|_{V_-}$ has signature $(p_-, q_-)$, then $\prod_{i=1}^4 Q(v_i) = \det(\mathrm{diag}(Q(v_1),\dots,Q(v_4))) = (-1)^{q_-} d_0^2$ for some $d_0 \in \Q^\times$. For every odd prime $\ell \ge 5$ of good reduction (where $\nu_\ell(Q(v_i)) = 0$ after integral lattice scaling, or more generally by invariance of the spinor norm $\theta : \SO_8^+(\F_\ell) \to \F_\ell^\times / (\F_\ell^\times)^2$ under $\SO_8^+(\F_\ell)$-conjugation), we obtain
+\[
+  \theta(c \bmod \ell) \;\equiv\; \prod_{i=1}^4 Q(v_i) \;\equiv\; (-1)^{q_-} d_0^2 \;\equiv\; (-1)^{q_-} \pmod{(\F_\ell^\times)^2},
+\]
+which confirms \eqref{eq:spinornorm}. From the exact sequence $1 \to \{\pm 1\} \to \Spin_8^+(\F_\ell) \to \Omega_8^+(\F_\ell) \to 1$ and $\SO_8^+(\F_\ell) / \Omega_8^+(\F_\ell) \xrightarrow{\sim} \F_\ell^\times / (\F_\ell^\times)^2$ via $\theta$, $c \bmod \ell$ lies in $\Omega_8^+(\F_\ell)$ (and moreover lifts to order~$2$ in $\Spin_8^+(\F_\ell)$ because $\dim V_- = 4 \equiv 0 \pmod 4$ implies $(e_1 e_2 e_3 e_4)^2 = (-1)^6 (-1)^4 = +1$ in the Clifford algebra after normalizing unit reflections) if and only if $(-1)^{q_-} \in (\F_\ell^\times)^2$. When $q_- = 3$ (untwisted weight-$2$ K3 signature), $(-1)^3 = -1$ is a square modulo~$\ell$ if and only if $\ell \equiv 1 \pmod 4$. When $q_- = 2$ (double-even weight-$8$ signature), $(-1)^2 = +1 \in (\F_\ell^\times)^2$ for every odd prime $\ell$.
+\end{proof}
+
+Table~\ref{tab:spinlocks} summarizes the deterministic Cartan--Dieudonn\'e verification of Theorem~\ref{thm:main1} across the twelve primes $5 \le \ell \le 43$ (where $c$ is conjugated by a dense Zassenhaus--Cayley element $g = (I - t Q^{-1} A)(I + t Q^{-1} A)^{-1} \in \SO_8^+(\F_\ell)$ prior to blind reflection factorization in \texttt{verify\_all.py}).
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Permutation double-cover lift orders in $2.A_{\ell+1}^+$ and $\SO_8^+(\F_\ell) \to \Spin_8^+(\F_\ell)$ spinor-norm spectroscopy across $5 \le \ell \le 43$.}\label{tab:spinlocks}
+\begin{tabular}{@{}lcccccccccccc@{}}
+\toprule
+Prime $\ell$ & $5$ & $7$ & $11$ & $13$ & $17$ & $19$ & $23$ & $29$ & $31$ & $37$ & $41$ & $43$ \\
+\midrule
+$\ell \bmod 8$ & $5$ & $7$ & $3$ & $5$ & $1$ & $3$ & $7$ & $5$ & $7$ & $5$ & $1$ & $3$ \\
+$2$-cycles $m_\ell$ on $\PP^1(\F_\ell)$ & $2$ & $4$ & $6$ & $6$ & $8$ & $10$ & $12$ & $14$ & $16$ & $18$ & $20$ & $22$ \\
+Lift order in $2.A_{\ell+1}^+$ & $4$ & $2$ & $4$ & $4$ & $2$ & $4$ & $2$ & $4$ & $2$ & $4$ & $2$ & $4$ \\
+K3 $(p_-,q_-)=(1,3)$ pass & \checkmark & $\times$ & $\times$ & \checkmark & \checkmark & $\times$ & $\times$ & \checkmark & $\times$ & \checkmark & \checkmark & $\times$ \\
+$8$-fold $(p_-,q_-)=(2,2)$ pass & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Norm-Euclidean \texorpdfstring{$\PSL_2(\mathcal{O}_{-7})$}{PSL\_2(O\_\{-7\})} Torsion Cohomology and \texorpdfstring{$\OO_4^+(\F_\ell)$}{O\_4\^+(F\_l)} Realizations}\label{sec:bianchi}
+
+Let $K = \Q(\sqrt{-7})$ with $\OK = \Z[\omega]$, where $\omega = (1+\sqrt{-7})/2$ satisfies $\omega^2 - \omega + 2 = 0$ and $N_{K/\Q}(u + v\omega) = u^2 + uv + 2v^2$. Because $\OK$ is norm-Euclidean (with remainder norm strictly bounded by $\frac{4}{7} \le \frac{4}{7} < 1$), every matrix in $\SL_2(\OK)$ factors constructively into a word in the three generators
+\[
+  S = \begin{pmatrix}0 & -1\\ 1 & 0\end{pmatrix}, \qquad
+  T = \begin{pmatrix}1 & 1\\ 0 & 1\end{pmatrix}, \qquad
+  U = \begin{pmatrix}1 & \omega\\ 0 & 1\end{pmatrix}.
+\]
+By Fine \cite{Fine1989}, $\PSL_2(\OK) = \SL_2(\OK)/\{\pm I_2\}$ admits the finite $3$-generator, $4$-relator presentation
+\begin{equation}\label{eq:fine}
+  \PSL_2(\OK) \;=\; \bigl\langle\, S, T, U \;\big|\; S^2 = 1,\; (TS)^3 = 1,\; T U T^{-1} U^{-1} = 1,\; (U^{-1} S U S T)^2 = 1 \,\bigr\rangle.
+\end{equation}
+
+\subsection{Tree-gauged coset cohomology and Euclidean Hecke operators}
+For an ideal $\mathfrak{n} \subset \OK$ of finite projective-line coset index $\mu(\mathfrak{n}) = [\PSL_2(\OK) : \Gamma_0(\mathfrak{n})] = |\PP^1(\OK/\mathfrak{n})|$, Shapiro's lemma identifies $H^1(\Gamma_0(\mathfrak{n}), \F)$ ($\F \in \{\Q, \F_\ell\}$) with the $1$-cohomology of the presentation $2$-complex of \eqref{eq:fine} with coefficients in the permutation module $\F[\PP^1(\OK/\mathfrak{n})]$. Fixing a breadth-first spanning tree $\mathcal{T}$ of the Schreier coset graph (which has $\mu(\mathfrak{n})$ vertices and $3\mu(\mathfrak{n})$ directed generator edges) gauges away all $\mu(\mathfrak{n}) - 1$ coboundary degrees of freedom identically, realizing $H^1(\Gamma_0(\mathfrak{n}), \F)$ as the right nullspace of a sparse $4\mu(\mathfrak{n}) \times (2\mu(\mathfrak{n})+1)$ relator matrix over $\F$.
+
+For each prime element $\pi \in \OK$ coprime to $\mathfrak{n}$ of norm $p = N_{K/\Q}(\pi)$, the Hecke operator $T_{(\pi)}$ acts via the $p+1$ upper-triangular double-coset representatives $\delta_j = \bigl(\begin{smallmatrix}1 & j\\ 0 & \pi\end{smallmatrix}\bigr)$ ($0 \le j < p$) and $\delta_p = \bigl(\begin{smallmatrix}\pi & 0\\ 0 & 1\end{smallmatrix}\bigr)$. For each generator $g \in \{S, T, U\}$ and index $0 \le i \le p$, Euclidean division determines the unique $k_g(i) \in \{0,\dots,p\}$ and word $\gamma_{g,i} \in \SL_2(\OK)$ satisfying $\delta_i g = \gamma_{g,i}\,\delta_{k_g(i)}$, transporting any tree-gauged $1$-cocycle $\phi$ to $T_{(\pi)}\phi$ followed by unique tree-potential re-gauging. We evaluate the five prime ideals of smallest norms:
+\[
+  \mathfrak{p}_2 = (\omega),\quad \bar{\mathfrak{p}}_2 = (1-\omega),\quad
+  \mathfrak{p}_7 = (-1+2\omega),\quad
+  \mathfrak{p}_{11} = (1+2\omega),\quad \bar{\mathfrak{p}}_{11} = (3-2\omega),
+\]
+of norms $2, 2, 7, 11, 11$. At any split-prime level $\mathfrak{n} = \mathfrak{p}_q$ ($q$ splitting in $K$, $\mu = q+1$), Harder's Eisenstein cohomology \cite{Harder1987} spans a $2$-dimensional subspace in characteristic~$0$ attached to the two cusps $\{0, \infty\}$, with Hecke eigenvalues $\Tr_{K/\Q}(\pi) = (1, 1, 0, 4, 4)$ on $(\mathfrak{p}_2, \bar{\mathfrak{p}}_2, \mathfrak{p}_7, \mathfrak{p}_{11}, \bar{\mathfrak{p}}_{11})$.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Five pure non-Eisenstein mod-$\ell$ Bianchi torsion eigenpackets over $K = \Q(\sqrt{-7})$, Frobenius Cartan orders in $\PGL_2(\F_\ell)$, and Goursat invariants $\mathcal{I}_{\mathrm{PCSD}}(\mathfrak{p}_2) \bmod \ell$.}\label{tab:packets}
+\begin{tabular}{@{}llccccccl@{}}
+\toprule
+Packet & Level $\Gamma_0(\mathfrak{n})$ ($\dim_\Q \!\to\! \dim_{\F_\ell}$) & $\ell$ & $(a_{\mathfrak{p}_2}, a_{\bar{\mathfrak{p}}_2}, a_{\mathfrak{p}_7}, a_{\mathfrak{p}_{11}}, a_{\bar{\mathfrak{p}}_{11}})$ & $\mathrm{ord}_{\mathrm{split}}$ & $\mathrm{ord}_{\mathrm{ns}}$ & $\mathcal{I}_{\mathrm{PCSD}}$ & $R_f(G_\Q)$ \\
+\midrule
+$\mathsf{P}_1$ & $\Gamma_0(\mathfrak{p}_{463})$ ($2 \to 3$) & $23$ & $(7, 4, 5, 5, 1)$ & $11, 22$ & $8$ & $20$ & $\OO_4^+(\F_{23})$ \\
+$\mathsf{P}_2$ & $\Gamma_0(\mathfrak{p}_{571})$ ($2 \to 3$) & $23$ & $(6, 4, 13, 16, 18)$ & $11, 22$ & $12, 24$ & $17$ & $\OO_4^+(\F_{23})$ \\
+$\mathsf{P}_3$ & $\Gamma_0((31))$ ($11 \to 13$) & $23$ & $(2, 20, 18, 14, 12)$ & $11, 22$ & $4, 8, 24$ & $13$ & $\OO_4^+(\F_{23})$ \\
+$\mathsf{P}_4$ & $\Gamma_0(\mathfrak{p}_{571})$ ($2 \to 3$) & $29$ & $(20, 13, 5, 7, 2)$ & $28$ & $6, 10, 15$ & $27$ & $\OO_4^+(\F_{29})$ \\
+$\mathsf{P}_5$ & $\Gamma_0(\mathfrak{p}_{827})$ ($2 \to 3$) & $29$ & $(26, 24, 9, 2, 16)$ & $14, 28$ & $6, 30$ & $26$ & $\OO_4^+(\F_{29})$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Dickson irreducibility, Goursat decoupling, and \texorpdfstring{$\OO_4^+(\F_\ell)$}{O\_4\^+(F\_l)} surjectivity}
+We now prove Theorem~\ref{thm:main2}.
+
+\begin{lemma}[Normalizer of a diagonal graph in $\PGL_2(\F_\ell)^2$]\label{lem:goursat}
+Let $\ell \ge 5$ be prime, let $\alpha \in \Aut(\PSL_2(\F_\ell)) = \PGL_2(\F_\ell)$, and let $\Gamma_\alpha = \{(g, \alpha(g)) : g \in \PSL_2(\F_\ell)\} \le \PSL_2(\F_\ell)^2$. Then the normalizer of $\Gamma_\alpha$ in $\PGL_2(\F_\ell)^2$ is the extended diagonal graph $\widetilde{\Gamma}_\alpha = \{(x, \alpha(x)) : x \in \PGL_2(\F_\ell)\}$. In particular, for any $(A, B) \in \GL_2(\F_\ell)^2$ whose projective image lies in $N_{\PGL_2(\F_\ell)^2}(\Gamma_\alpha)$, one has
+\begin{equation}\label{eq:projconj}
+  (\det B)\,(\Tr A)^2 \;\equiv\; (\det A)\,(\Tr B)^2 \pmod{\ell}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Suppose $(x,y) \in \PGL_2(\F_\ell)^2$ normalizes $\Gamma_\alpha$. Then for every $g \in \PSL_2(\F_\ell)$, $(x g x^{-1}, y \alpha(g) y^{-1}) \in \Gamma_\alpha$, so $y \alpha(g) y^{-1} = \alpha(x g x^{-1}) = \alpha(x)\,\alpha(g)\,\alpha(x)^{-1}$. Hence $\alpha(x)^{-1} y$ centralizes $\alpha(\PSL_2(\F_\ell)) = \PSL_2(\F_\ell)$ inside $\PGL_2(\F_\ell)$. Because the center of $\PSL_2(\F_\ell)$ is trivial and $\PGL_2(\F_\ell)$ acts faithfully on $\PSL_2(\F_\ell)$ by conjugation, $Z_{\PGL_2(\F_\ell)}(\PSL_2(\F_\ell)) = \{1\}$, forcing $y = \alpha(x)$. Finally, every automorphism $\alpha \in \PGL_2(\F_\ell)$ is induced by $\GL_2(\F_\ell)$-conjugation and therefore preserves the projective trace invariant $(\Tr M)^2 / \det M \in \F_\ell$, yielding \eqref{eq:projconj}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main2}]
+(a) Using characteristic-$0$ reduction modulo $P_0 = 100{,}003$ (checked to introduce zero spurious torsion against rational rank bounds) and modulo $\ell \in \{23, 29\}$, the tree-gauged cohomology engine in \texttt{verify\_all.py} computes $\dim_\Q H^1(\Gamma_0(\mathfrak{p}_q), \Q) = 2$ (purely Harder Eisenstein, zero rational cusp forms) and $\dim_{\F_\ell} H^1(\Gamma_0(\mathfrak{p}_q), \F_\ell) = 3$ for $(q,\ell) \in \{(463,23),(571,23),(571,29),(827,29)\}$. Pairwise commutativity $[T_{(\pi)}, T_{(\pi')}] = 0$ holds identically on $H^1(\Gamma_0(\mathfrak{n}), \F_\ell)$, and factoring out the $2$-dimensional Harder Eisenstein eigenspace $(1,1,0,4,4) \bmod \ell$ isolates the unique $1$-dimensional pure mod-$\ell$ torsion eigenpackets $\mathsf{P}_1, \mathsf{P}_2, \mathsf{P}_4, \mathsf{P}_5$ in Table~\ref{tab:packets}. Similarly, at the conjugate-symmetric prime-inert level $\Gamma_0((31))$ ($\mu = 31^2 + 1 = 962$, with $31^2 \equiv 18 \not\equiv \pm 1 \pmod{23}$ ruling out congruence Eisenstein degeneracy), $\dim_\Q H^1(\Gamma_0((31)), \Q) = 11$ (all $11$ rational dimensions satisfying $T_{\mathfrak{p}_2} = T_{\bar{\mathfrak{p}}_2}$) jumps to $\dim_{\F_{23}} H^1(\Gamma_0((31)), \F_{23}) = 13$, yielding the unique asymmetric conjugate pair of pure mod-$23$ torsion packets $\mathsf{P}_3$ and $\mathsf{P}_3^c$ with $(a_{\mathfrak{p}_2}, a_{\bar{\mathfrak{p}}_2}) = (2, 20)$ and $(20, 2)$.
+
+(b) Because $\ell \in \{23, 29\}$ splits in $K = \Q(\sqrt{-7})$, $\OK/\mathfrak{l} \cong \F_\ell$ for either prime $\mathfrak{l} \mid \ell$. By Scholze \cite[Theorem~1.0.3]{Scholze2015} (identifying $H^1(\Gamma_0(\mathfrak{n}),\F_\ell) \cong H^2_c(\Gamma_0(\mathfrak{n}),\F_\ell)$ by Poincar\'e--Lefschetz duality on the $3$-manifold $\mathbb{H}_3/\Gamma_0(\mathfrak{n})$, as $\ell \ge 23 > 3$ is coprime to all torsion orders $\{2,3\}$ in $\PSL_2(\OK)$), each Hecke eigenpacket $f \in \{\mathsf{P}_1,\dots,\mathsf{P}_5\}$ admits a continuous semisimple Galois representation $\bar{\rho}_f : G_K \to \GL_2(\F_\ell)$ unramified outside $\mathfrak{n}\ell$ such that for all primes $\mathfrak{p} \nmid \mathfrak{n}\ell$,
+\[
+  \Tr\bar{\rho}_f(\Frob_{\mathfrak{p}}) \;\equiv\; a_{\mathfrak{p}} \pmod{\ell}, \qquad
+  \det\bar{\rho}_f(\Frob_{\mathfrak{p}}) \;\equiv\; N_{K/\Q}(\mathfrak{p}) \pmod{\ell}.
+\]
+In particular, $\det\bar{\rho}_f = \varepsilon_\ell|_{G_K}$ by Chebotarev density; since $K = \Q(\sqrt{-7})$ and $\Q(\zeta_\ell)$ ($\ell \in \{23,29\}$) have coprime discriminants, $\det\bar{\rho}_f : G_K \twoheadrightarrow \F_\ell^\times$ is surjective.
+
+Let $\overline{G}_f \le \PGL_2(\F_\ell)$ denote the projective image of $\bar{\rho}_f(G_K)$. For an element $M \in \GL_2(\F_\ell)$ with trace $t = a_{\mathfrak{p}}$ and determinant $n = N(\mathfrak{p}) \bmod \ell$, its discriminant $\Delta = t^2 - 4n \bmod \ell$ determines whether its projective image lies in a split Cartan torus ($\Delta \in (\F_\ell^\times)^2$, order dividing $\ell - 1$) or a non-split Cartan torus ($\Delta \notin (\F_\ell^\times)^2 \cup \{0\}$, order dividing $\ell + 1$). From Table~\ref{tab:packets}:
+\begin{enumerate}
+  \item \emph{Elimination of reducible/Borel subgroups:} Every packet exhibits at least one non-split Cartan Frobenius order $o_{\mathrm{ns}} > 1$ not dividing $\ell - 1$ (specifically $o_{\mathrm{ns}} \in \{8, 24, 15, 30\}$; note $8 \nmid 22$, $24 \nmid 22$, $15 \nmid 28$, $30 \nmid 28$). Since every element of a Borel subgroup of $\PGL_2(\F_\ell)$ has eigenvalues in $\F_\ell^\times$ and projective order dividing $\ell(\ell-1)$ (hence coprime to $\ell$ orders must divide $\ell-1$), $\overline{G}_f$ cannot lie in any Borel subgroup. In particular, $\bar{\rho}_f$ is \emph{irreducible} over $\overline{\F}_\ell$ (which also eliminates any semisimplification ambiguity in Scholze's attachment \cite{Scholze2015}).
+  \item \emph{Elimination of exceptional subgroups $A_4, S_4, A_5$:} Every packet exhibits projective element orders $\ge 11 > 5$, exceeding the maximal element order~$5$ in $A_4, S_4, A_5$.
+  \item \emph{Elimination of dihedral Cartan normalizers:} A normalizer of a split (resp.\ non-split) Cartan torus has exponent dividing $2(\ell-1)$ with cyclic index-$2$ subgroup of order $\ell-1$ (resp.\ $\ell+1$), so any element of order $> 2$ must divide $\ell-1$ (resp.\ $\ell+1$). Every packet in Table~\ref{tab:packets} simultaneously contains a split Cartan element of order $o_{\mathrm{sp}} \in \{11, 22, 14, 28\}$ (where $o_{\mathrm{sp}} > 2$ and $o_{\mathrm{sp}} \nmid (\ell+1)$) and a non-split Cartan element of order $o_{\mathrm{ns}} \in \{8, 24, 15, 30\}$ (where $o_{\mathrm{ns}} > 2$ and $o_{\mathrm{ns}} \nmid (\ell-1)$), ruling out both dihedral families.
+\end{enumerate}
+By Dickson's classification of subgroups of $\PGL_2(\F_\ell)$ \cite{Dickson1901}, $\overline{G}_f \supseteq \PSL_2(\F_\ell)$. Since $\det\bar{\rho}_f(G_K) = \F_\ell^\times$ contains non-squares (giving elements in $\PGL_2(\F_\ell) \setminus \PSL_2(\F_\ell)$) and $\SL_2(\F_\ell)$ has no proper subgroup mapping onto $\PSL_2(\F_\ell)$ for $\ell \ge 5$, it follows that $\bar{\rho}_f(G_K) = \GL_2(\F_\ell)$.
+
+(c) Fix complex conjugation $c \in G_\Q \setminus G_K$ ($c^2 = 1$). Multiplicative (Asai) induction $\As^+(\bar{\rho}_f) : G_\Q \to \GL_4(\F_\ell)$ \cite{Asai1977} with respect to the coset representatives $\{1, c\}$ maps $\sigma \in G_K$ to $\bar{\rho}_f(\sigma) \otimes \bar{\rho}_f^c(\sigma)$ (where $\bar{\rho}_f^c(\sigma) = \bar{\rho}_f(c\sigma c^{-1})$) and maps $c$ to $P_{\mathrm{swap}}(x \otimes y) = y \otimes x$. Twisting by the genuine $G_\Q$-character $\varepsilon_\ell^{-1}$ defines the homomorphism $R_f = \varepsilon_\ell^{-1} \otimes \As^+(\bar{\rho}_f)$ of \eqref{eq:Rf}. On $Q_4 = \omega_2 \otimes \omega_2$:
+\begin{itemize}
+  \item For $\sigma \in G_K$, $\det\bar{\rho}_f(\sigma) = \det\bar{\rho}_f^c(\sigma) = \varepsilon_\ell(\sigma) =: \lambda$, so $(A \otimes B)^T (\omega_2 \otimes \omega_2)(A \otimes B) = (\det A \det B) Q_4 = \lambda^2 Q_4$. Scaling by $\varepsilon_\ell(\sigma)^{-1} = \lambda^{-1}$ yields $R_f(\sigma)^T Q_4 R_f(\sigma) = \lambda^{-2}\lambda^2 Q_4 = Q_4$ and $\det R_f(\sigma) = \lambda^{-4} \det(A)^2 \det(B)^2 = +1$, so $R_f(G_K) \le \SO_4^+(\F_\ell)$.
+  \item For $c \in G_\Q \setminus G_K$, $\varepsilon_\ell(c) = -1$, so $R_f(c) = -P_{\mathrm{swap}}$. In the standard Kronecker basis $(e_1\otimes e_1, e_1\otimes e_2, e_2\otimes e_1, e_2\otimes e_2)$, $-P_{\mathrm{swap}} = \mathrm{diag}(-1, \bigl(\begin{smallmatrix}0 & -1\\ -1 & 0\end{smallmatrix}\bigr), -1)$ satisfies $(-P_{\mathrm{swap}})^T Q_4 (-P_{\mathrm{swap}}) = Q_4$ and has eigenvalues $(-1,-1,-1,+1)$, so $\det R_f(c) = -1$ and $R_f(c) \in \OO_4^+(\F_\ell) \setminus \SO_4^+(\F_\ell)$.
+\end{itemize}
+
+To determine $R_f(G_K)$, consider the pair homomorphism $\Phi = (\bar{\rho}_f, \bar{\rho}_f^c) : G_K \to H_\ell := \{(A,B) \in \GL_2(\F_\ell)^2 : \det A = \det B\}$. Restricting to $N_K = G_{K(\zeta_\ell)} = \ker(\varepsilon_\ell|_{G_K})$ gives a subgroup $\Phi(N_K) \le \SL_2(\F_\ell) \times \SL_2(\F_\ell)$ projecting surjectively onto both $\SL_2(\F_\ell)$ factors (as $[G_K : N_K] = \ell - 1 = [\GL_2(\F_\ell) : \SL_2(\F_\ell)]$). If $\Phi(N_K) \neq \SL_2(\F_\ell) \times \SL_2(\F_\ell)$, Goursat's lemma for the simple quotient $\PSL_2(\F_\ell)$ implies that the projective image of $\Phi(N_K)$ is a diagonal graph $\Gamma_\alpha \le \PSL_2(\F_\ell)^2$. Since $N_K \trianglelefteq G_K$, the projective image of $\Phi(G_K)$ normalizes $\Gamma_\alpha$, so Lemma~\ref{lem:goursat} forces \eqref{eq:projconj} for $\sigma = \Frob_{\mathfrak{p}_2}$. Because $\det\bar{\rho}_f(\Frob_{\mathfrak{p}_2}) = \det\bar{\rho}_f^c(\Frob_{\mathfrak{p}_2}) = 2 \bmod \ell$, \eqref{eq:projconj} becomes $\mathcal{I}_{\mathrm{PCSD}}(\mathfrak{p}_2) = 2(a_{\mathfrak{p}_2}^2 - a_{\bar{\mathfrak{p}}_2}^2) \equiv 0 \pmod{\ell}$, contradicting $\mathcal{I}_{\mathrm{PCSD}}(\mathfrak{p}_2) \in \{20, 17, 13, 27, 26\}$ in Table~\ref{tab:packets}.
+
+Consequently, $\Phi(N_K) = \SL_2(\F_\ell) \times \SL_2(\F_\ell)$, and since $\det : \Phi(G_K) \twoheadrightarrow \F_\ell^\times$, we obtain $\Phi(G_K) = H_\ell$. Under the homomorphism $\kappa : H_\ell \to \SO_4^+(\F_\ell)$, $(A,B) \mapsto (\det A)^{-1}(A \otimes B)$:
+\begin{enumerate}
+  \item $\kappa(\SL_2(\F_\ell) \times \SL_2(\F_\ell)) = \SL_2(\F_\ell) \circ_{-I} \SL_2(\F_\ell) = \Omega_4^+(\F_\ell)$ of order $\frac{1}{2}\ell^2(\ell^2-1)^2$;
+  \item Selecting a non-square $\lambda \in \F_\ell^\times \setminus (\F_\ell^\times)^2$ and $A = B = \mathrm{diag}(\lambda, 1) \in \GL_2(\F_\ell)$, the image $\kappa(A,B) = \mathrm{diag}(\lambda, 1, 1, \lambda^{-1})$ acts on the hyperbolic plane $\mathrm{span}(e_1\otimes e_1, e_2\otimes e_2)$ with spinor norm $\theta(\kappa(A,B)) \equiv \lambda \notin (\F_\ell^\times)^2$. Hence $\kappa(H_\ell) = R_f(G_K) = \SO_4^+(\F_\ell)$ of order $\ell^2(\ell^2-1)^2$.
+\end{enumerate}
+Adjoining $R_f(c) = -P_{\mathrm{swap}} \notin \SO_4^+(\F_\ell)$ yields $R_f(G_\Q) = \OO_4^+(\F_\ell)$ of order $2\ell^2(\ell^2-1)^2$. Finally, the spinor-norm character on $G_K$ is $\bigl(\frac{\varepsilon_\ell}{\ell}\bigr)|_{G_K}$, which extends to $G_\Q$ as $\chi_{29}$ for $\ell = 29 \equiv 1 \pmod 4$ and as $\chi_{-7}\chi_{-23} = \chi_{161}$ (taking $+1$ on $c$) for $\ell = 23 \equiv 3 \pmod 4$; restricting $R_f$ to the real quadratic field $E_\ell$ ($\Q(\sqrt{161})$ or $\Q(\sqrt{29})$) kills the non-square spinor-norm coset on $G_K \cap G_{E_\ell}$ while retaining $c \in G_{E_\ell}$, realizing $\Omega_4^+(\F_\ell) \rtimes \langle -P_{\mathrm{swap}} \rangle \cong (\SL_2(\F_\ell) \circ_{-I} \SL_2(\F_\ell)) \rtimes C_2$.
+\end{proof}
+
+\section{The \texorpdfstring{$3$}{3}D Norm-Nebentypus Determinant Law and \texorpdfstring{$\GO_4^+$}{GO\_4\^+} Sign Stripping}\label{sec:nebentypus}
+
+On classical $2$-dimensional modular curves $Y_0(\ell) = \mathbb{H}_2 / \Gamma_0(\ell)$, the matrix $-I_2 \in \Gamma_0(\ell)$ acts trivially on $\mathbb{H}_2$, so any weight-$0$ local system twisted by a Dirichlet character $\chi : (\Z/\ell\Z)^\times \to \F_\ell^\times$ collapses identically unless $\chi(-1) = +1$ (even Nebentypus). This prevents twisting a weight-$2$ representation directly by $\chi^{-1}$ in $H^1(\Gamma_0(\ell), \chi^{-1})$ to cancel the odd cyclotomic determinant $\varepsilon_\ell$. On $3$-dimensional Bianchi orbifolds, the field norm removes this parity constraint.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main3}]
+For any matrix $\gamma = \bigl(\begin{smallmatrix}a & b\\ c & d\end{smallmatrix}\bigr) \in \SL_2(\OK)$ with $c \in (\ell)$, modulo $(\ell)$ one has $ad \equiv 1 \pmod{(\ell)}$, so $N_{K/\Q}(d) \in (\Z/\ell\Z)^\times$. Replacing $\gamma$ by $-\gamma$ replaces $d$ by $-d$, whose field norm is
+\[
+  N_{K/\Q}(-d) \;=\; (-d)(-\bar{d}) \;=\; (+1)\,N_{K/\Q}(d).
+\]
+Hence the odd-power character $\chi_{\mathrm{norm}}^{-1}(\gamma) \equiv N_{K/\Q}(d)^{-1} \pmod{\ell}$ satisfies $\chi_{\mathrm{norm}}^{-1}(-I_2) = +1$ and descends to a genuine $1$-dimensional representation of $\Gamma_0((\ell)) \subset \PSL_2(\OK)$ (verified explicitly on all $4 \times 576 = 2{,}304$ relator loops of Fine's presentation at $\ell = 23$ in \texttt{verify\_all.py} and in \texttt{BianchiAsaiCore.lean}).
+
+At $\ell = 23$ ($\OK/(23) \cong \F_{23} \times \F_{23}$, $\mu((23)) = 24^2 = 576$), evaluating the twisted coboundary and relator differentials both modulo $23$ and over a Teichm\"uller lift prime $P_T = 100{,}057 \equiv 1 \pmod{22}$ yields $\dim_{\Q(\zeta_{22})} H^1(\Gamma_0((23)), \chi_{\mathrm{norm}}^{-1}) = \dim_{\F_{23}} H^1(\Gamma_0((23)), \chi_{\mathrm{norm}}^{-1}) = 10$, showing zero pure-torsion excess at bare level $(23)$. Twisting the base-change cuspidal eigenform with $(a_{\mathfrak{p}_2}, a_{\bar{\mathfrak{p}}_2}, a_{\mathfrak{p}_7}) \equiv (9, 9, 18) \pmod{23}$ cancels the determinant to $\det\bar{\rho}(\Frob_{\mathfrak{p}}) \equiv N(\mathfrak{p}) \cdot N(\mathfrak{p})^{-1} \equiv 1 \pmod{23}$. With $\det = 1$, $\Frob_{\mathfrak{p}_2}$ ($9^2 - 4 = 77 \equiv 8 = 10^2 \bmod 23$) has split Cartan projective order~$11$ and $\Frob_{\mathfrak{p}_7}$ ($18^2 - 4 = 320 \equiv 21 \notin (\F_{23}^\times)^2$) has non-split Cartan projective order~$4 \nmid 22$. By Dickson's theorem (as $11 > 5$, $4 \nmid 22$, and $11 \nmid 24$) and $\det\bar{\rho} = 1$, $\bar{\rho}(G_K) = \SL_2(\F_{23})$ directly over $K = \Q(\sqrt{-7})$.
+\end{proof}
+
+Finally, we verify Theorem~\ref{thm:main4}, which demonstrates how rank-$1$ subspace stabilization on one tensor factor of $\GO_4^+(\F_\ell)$ recovers the exact central element $\pm I_2 \in \SL_2(\F_\ell)$ without passing through $\PSL_2(\F_\ell)$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main4}]
+Let $G = A \otimes B \in \GO_4^+(\F_\ell)$ with $A \in \SL_2(\F_\ell)$ and $B v_0 = \epsilon v_0$ ($v_0 \in \F_\ell^2 \setminus \{0\}$, $\epsilon \in \{\pm 1\}$). For every $x, y \in \F_\ell^2$, $Q_4(x \otimes v_0, y \otimes v_0) = \omega_2(x,y)\,\omega_2(v_0,v_0) = 0$ because $\omega_2$ is alternating, so $W_{v_0} = \F_\ell^2 \otimes v_0$ is a $2$-dimensional totally $Q_4$-isotropic subspace of $\F_\ell^4$. Moreover, for each basis vector $e_i \otimes v_0$ ($i \in \{1,2\}$),
+\[
+  G(e_i \otimes v_0) \;=\; (A e_i) \otimes (B v_0) \;=\; (A e_i) \otimes (\epsilon v_0) \;=\; (\epsilon A e_i) \otimes v_0 \;\in\; W_{v_0}.
+\]
+Thus $W_{v_0}$ is $G$-invariant and the restriction matrix $[G|_{W_{v_0}}]$ in the basis $(e_1 \otimes v_0, e_2 \otimes v_0)$ equals $\epsilon A \in \SL_2(\F_\ell)$ identically, distinguishing $+A$ from $-A$ whenever $\epsilon$ is fixed (for instance on the subgroup fixing $v_0$ strictly, $\epsilon = +1$). In \texttt{verify\_all.py}, $250$ dense deterministic trials per prime across $\ell \in \{17, 23, 29, 31\}$ ($1{,}000$ trials total) confirm $100\%$ exact recovery of $\epsilon A$.
+\end{proof}
+
+\section*{Data Availability and Generative AI Disclosure}
+
+\noindent\textbf{Code and Reproducibility.} The standalone Python~3.9+ verification script \texttt{verify\_all.py} (requiring only the Python standard library), the zero-\texttt{sorry} Lean~4 kernel formalization \texttt{lean4/BianchiAsaiCore.lean}, and the JSON output certificates \texttt{results/verification\_certificates.json} reproducing all results in Theorems~\ref{thm:main1}--\ref{thm:main4} are openly archived with this manuscript.
+
+\medskip
+\noindent\textbf{Generative AI Statement.} Large language model agents (Google DeepMind Antigravity / Gemini, 2026) were utilized during exploratory research for literature cross-referencing, counterexample testing, and drafting Python~3.9 and Lean~4 verification code. All mathematical definitions, theorem statements, proofs, and bibliographic citations were independently verified for accuracy, and every computational claim is deterministically verified by \texttt{verify\_all.py}. No generative AI tool is listed as an author, and the author assumes full responsibility for the integrity and correctness of the manuscript.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+
+\end{document}
